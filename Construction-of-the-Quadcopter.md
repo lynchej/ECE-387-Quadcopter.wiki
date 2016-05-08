@@ -1,0 +1,2 @@
+###Step 0: Planning
+In creating this quadcopter, there are a few steps and skills that should be addressed. The first of these steps is to plan the layout of the quadcopter. It is very important that all of the pieces for the quadcopter not only fit on the frame, but that they are also compatible with each other. Planning before constructing the quadcopter will save a lot of time in the long run. 
