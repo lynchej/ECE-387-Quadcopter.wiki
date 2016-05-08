@@ -1,2 +1,6 @@
 ###Step 0: Planning
 In creating this quadcopter, there are a few steps and skills that should be addressed. The first of these steps is to plan the layout of the quadcopter. It is very important that all of the pieces for the quadcopter not only fit on the frame, but that they are also compatible with each other. Planning before constructing the quadcopter will save a lot of time in the long run. 
+
+It is also necessary to address some skills that will make the quadcopter process easier. However, while these skills are useful in creating a quadcopter, they are by no means prerequisites, and if the creative drive and patience is present, it is possible to complete this project without a hefty amount of experience.
+  1. Soldering
+        Soldering is a very important skill to have when creating a quadcopter. Almost every component in the quadcopter needs to be soldered to another part. That being said, there are two recommendations we have in regards to soldering: 1) If you have never soldered before, practice on a few cheap and simple projects before attempting a quadcopter, and 2) It is very much recommended to purchase a high quality soldering iron, as soldering with a cheap unreliable iron can make the quadcopter process long and arduous. 
