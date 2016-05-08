@@ -16,3 +16,7 @@ The first step of creating a quadcopter is to connect the ESCs and the Motors. A
 
 ###Step 2: Connecting the Motors to the Frame
 Once the motors and ESCs have been connected, it is time to install the motors into the frame. Beware that depending on which motors and frame was purchased, the holes on the frame may not be separated by a large enough distance for the motor. In this case, the holes can be drilled into the frame. This is also the time to decide on which motor design you wish to go with, as the direction of each individual motor does matter. After the motors are installed, do not install the propellers. 
+
+###Step 3: Setting up the Power Distribution Board
+
+The Power Distribution Board is one of the most important components of the quadcopter. Traces drawn on the board connect each of the wholes marked either + or -. This allows for an easy connection to be made, as in the end the battery can be connected to one port, and each ESC can be connected to its own port. In order to connect the ESC to the PDB, solder the Red and Black input cables into a set of positive and negative ports respectively. This should be repeated for each of the ESCs. Another set of wires should be soldered to a set of ports. This will be used to connect the battery to the PDB. **Note: Do not solder the battery itself to the Power Distribution Board.**
