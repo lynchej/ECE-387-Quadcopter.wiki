@@ -6,4 +6,6 @@ alt="IMAGE ALT TEXT HERE" width="500" height="400" border="10" /></a>
 
 In this demo video, we see the quadcopter attempting to take flight, with all of its components working. The quadcopter had it's propellers installed backwards, which prevented it from taking flight. However, all of the components worked effectively.
 
-[Example video showing unbalanced flight](https://youtu.be/QUSK7OpAyV4) See Problems faced-balancing issues for more video demonstrations.
+[Example video showing unbalanced flight](https://youtu.be/QUSK7OpAyV4) See Problems faced-balancing problems for more video demonstrations.
+
+[Software Demonstration Video]()
