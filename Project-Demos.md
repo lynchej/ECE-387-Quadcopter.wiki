@@ -8,4 +8,4 @@ In this demo video, we see the quadcopter attempting to take flight, with all of
 
 [Example video showing unbalanced flight](https://youtu.be/QUSK7OpAyV4) See Problems faced-balancing problems for more video demonstrations.
 
-[Software Demonstration Video]()
+[Software Demonstration Video Part 1]()[Part 2]()[Part 3](https://youtu.be/TsFyp_1K3oU)
