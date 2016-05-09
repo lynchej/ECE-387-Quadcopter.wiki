@@ -1,7 +1,7 @@
 # Problems Faced
 
 ## Motor Problems
-For a while, only three of our motors worked. In the end we found that this was due to one ESC being corroded because of moisture. Unfortunately we could not order a new one of these since we obtained it from Project High Flight and they are discontinued. [Motor ESC Broken](https://www.youtube.com/watch?v=E7bFfEWT5Pc)
+For a while, only three of our motors worked. In the end we found that this was due to one ESC being corroded because of moisture. Unfortunately we could not order a new one of these since we obtained it from Project High Flight and they are discontinued. [Motor ESC Broken](https://www.youtube.com/watch?v=E7bFfEWT5Pc) [With Replaced ESC](https://www.youtube.com/watch?v=6p9yHjdj1l0)
 
 ## Fire Problem
 Our power distribution board had a major defect in its design. Basically two of the traces got very hot at some point and burst into flames when we had our project completed. We had to solder our own wiring harness together and essentially create a power distribution board from scratch to power each motor, the raspberry pi, and allow input for the battery.
