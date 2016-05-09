@@ -4,3 +4,4 @@
 2. Soldering of all components on Quadcopter including Pi power supply
 3. Assembly of frame/motors and cardboard top of quadcopter
 4. Attachment of wires to flight controller since we ran out of female connectors and had to solder to male headers
+5. Attempted tuning of quadcopter
