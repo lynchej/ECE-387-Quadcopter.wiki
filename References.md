@@ -14,3 +14,8 @@
 
 [8]A. Mordvintsev and A. K., "Face Detection using Haar Cascades — OpenCV-Python Tutorials 1 documentation", Opencv-python-tutroals.readthedocs.io, 2016. [Online]. Available: http://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_objdetect/py_face_detection/py_face_detection.html. [Accessed: 09- May- 2016].
 
+[9]"Autonomous, Cardboard, Rasberry Pi Controlled QuadCopter", Instructables.com, 2016. [Online]. Available: http://www.instructables.com/id/Autonomous-Cardboard-Rasberry-Pi-Controlled-Quad/. [Accessed: 09- May- 2016].
+
+[10]"KK-Quad X setup guide – RCExplorer", Rcexplorer.se, 2011. [Online]. Available: http://rcexplorer.se/educational/2011/02/kk-quad-x-setup-guide/. [Accessed: 09- May- 2016].
+
+[11]"Flight Configurations", AeroQuad Forum, 2011. [Online]. Available: http://aeroquad.com/showwiki.php?title=Flight-Configurations. [Accessed: 09- May- 2016].
