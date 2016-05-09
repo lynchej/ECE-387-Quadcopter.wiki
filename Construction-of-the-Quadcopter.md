@@ -20,3 +20,9 @@ Once the motors and ESCs have been connected, it is time to install the motors i
 ###Step 3: Setting up the Power Distribution Board
 
 The Power Distribution Board is one of the most important components of the quadcopter. Traces drawn on the board connect each of the wholes marked either + or -. This allows for an easy connection to be made, as in the end the battery can be connected to one port, and each ESC can be connected to its own port. In order to connect the ESC to the PDB, solder the Red and Black input cables into a set of positive and negative ports respectively. This should be repeated for each of the ESCs. Another set of wires should be soldered to a set of ports. This will be used to connect the battery to the PDB. **Note: Do not solder the battery itself to the Power Distribution Board.** It is also possible to construct a power distribution cable, by taking 10 gauge cable and connecting each of the positive ends together, and each of the negative ends together. However, if possible, it is recommended to purchase a Power Distribution Board.
+
+###Step 4: Setting up the Flight Controller
+
+This step is very important towards your quadcopter. The easiest way to program your quadcopter is to flash firmware onto it. The firmware that we used was from [KKMulticopter Flashtool](http://lazyzero.de/en/modellbau/kkmulticopterflashtool). For our quadcopter, we were able to directly connect our flight controller to our computer with the AVR Programmer. The flashtool was then able to place the firmware we selected on. The type of firmware you will want will be based on the design of quadcopter you want. For our quadcopter, we decided to design an X copter, so we used the firmware that would allow for that.
+
+###Step 5: 
