@@ -31,7 +31,7 @@ Depending on which set of Transmitter and Receiver you are using, this process w
 
 ###Step 6: Working the Pi
 
-For this part of the project, it is important to take your time, as coding mistakes are very easy to make, and are not always easy to find. Follow the instructions for downloading [opencv](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/), as well as how to download python. These two pieces of software will be imperative in creating the facial recognition code. By looking through this guide, and the guides in our references, you should be able design the software to detect faces while flying. 
+For this part of the project, it is important to take your time, as coding mistakes are very easy to make, and are not always easy to find. Follow the instructions for downloading [opencv](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/), as well as how to download python. These two pieces of software will be imperative in creating the facial recognition code. Installing pip (a python package manager) is a must as well. This can be obtained by running the command 'sudo apt-get install pip' from the Pi's terminal. Other important libraries include imutils and numpy, both of which can be installed through the 'pip install imutil's or 'pip install numpy' commands. By looking through this guide, and the guides in our references, you should be able design the software to detect and capture images of faces while flying. 
 
 ###Step 7: Testing the configuration
 
