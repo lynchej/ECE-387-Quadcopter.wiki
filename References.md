@@ -19,3 +19,5 @@
 [10]"KK-Quad X setup guide – RCExplorer", Rcexplorer.se, 2011. [Online]. Available: http://rcexplorer.se/educational/2011/02/kk-quad-x-setup-guide/. [Accessed: 09- May- 2016].
 
 [11]"Flight Configurations", AeroQuad Forum, 2011. [Online]. Available: http://aeroquad.com/showwiki.php?title=Flight-Configurations. [Accessed: 09- May- 2016].
+
+See also: github repository under Manuals for our flight controller manual
