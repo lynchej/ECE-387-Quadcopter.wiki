@@ -29,14 +29,14 @@ This step is very important towards your quadcopter. The easiest way to program 
 
 Depending on which set of Transmitter and Receiver you are using, this process will be fairly easy. If you are using the kit that was used in this project, then the Transmitter and Receiver act on a specific signal that will allow for them to easily bind together. If you purchased a Transmitter and Receiver separately, this step will be dependent on the compatibility of the technologies. The most important feature is the module inside of the transmitter, which is what determines what kind of signal is sent to the receiver. If the two signals (the output signal and the expected input signal) are not the same signal, then it will be impossible to bind the transmitter and receiver. However, if the two are running on the same signal type, then the binding process will be fairly straight forward. **Note: The binding process is dependent on the type of controller you purchase.**
 
-###Working the Pi
+###Step 6: Working the Pi
 
 For this part of the project, it is important to take your time, as coding mistakes are very easy to make, and are not always easy to find. Follow the instructions for downloading [opencv](http://www.pyimagesearch.com/2015/10/26/how-to-install-opencv-3-on-raspbian-jessie/), as well as how to download python. These two pieces of software will be imperative in creating the facial recognition code. By looking through this guide, and the guides in our references, you should be able design the software to detect faces while flying. 
 
-###Step 6: Testing the configuration
+###Step 7: Testing the configuration
 
 At this point, the quadcopter should be ready for some testing. The first thing to do is to connect all of the ESC pins into the Flight Controller, and all of the Flight Controller pins into the Receiver. The exact location of these pins should be labeled on the datasheets. Once all of these pins have been connected, it is time to connect the battery to the power distribution board. Turn on the quadcopter, and turn on/arm the flight controller and push up on the throttle. At this point, you should see all four motors moving. If they are not, this means that somewhere in your path there is a loss of signal. It is very important to address these broken paths as soon as possible, as the quadcopter will be unable to fly with them. Assuming each motor is moving well, and each has been calibrated (to the specifications listed on their datasheets), your quadcopter should be almost ready to fly.
 
-###Step 7: Balancing
+###Step 8: Balancing
 
 This step will be one of the most difficult, as the quadcopter is naturally in an unbalanced position. In order to balance this system, follow the instructions for the specific motors and flight controller. General tips for this step include 1) Take it slow, as the quad copter can be easily damaged at this stage, 2) Fully understand your system, as even a slight turn in the wrong direction can break a propeller, and 3) Make sure do fly in an isolated space, as damage to both the quadcopter and to other objects can occur during this phase.
