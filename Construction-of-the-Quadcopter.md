@@ -37,16 +37,19 @@ For this part of the project, it is important to take your time, as coding mista
 
 At this point, the quadcopter should be ready for some testing. The first thing to do is to connect all of the ESC pins into the Flight Controller, and all of the Flight Controller pins into the Receiver. The exact location of these pins should be labeled on the datasheets. Once all of these pins have been connected, it is time to connect the battery to the power distribution board. Turn on the quadcopter, and turn on/arm the flight controller and push up on the throttle. At this point, you should see all four motors moving. If they are not, this means that somewhere in your path there is a loss of signal. It is very important to address these broken paths as soon as possible, as the quadcopter will be unable to fly with them. Assuming each motor is moving well, and each has been calibrated (to the specifications listed on their datasheets), your quadcopter should be almost ready to fly.
 
-**Motor Test:**
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=6p9yHjdj1l0
-" target="_blank"><img src="http://img.youtube.com/vi/6p9yHjdj1l0/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="500" height="400" border="10" /></a>
+**Motor Setup:**
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=pGFYh5CtqpY
 " target="_blank"><img src="http://img.youtube.com/vi/pGFYh5CtqpY/0.jpg" 
 alt="IMAGE ALT TEXT HERE" width="500" height="400" border="10" /></a>
 
+
+**Motor Test:**
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=6p9yHjdj1l0
+" target="_blank"><img src="http://img.youtube.com/vi/6p9yHjdj1l0/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="500" height="400" border="10" /></a>
 
 
 ###Step 8: Balancing
