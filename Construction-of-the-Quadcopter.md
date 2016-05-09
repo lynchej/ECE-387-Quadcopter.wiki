@@ -32,3 +32,7 @@ Depending on which set of Transmitter and Receiver you are using, this process w
 ###Step 6: Testing the configuration
 
 At this point, the quadcopter should be ready for some testing. The first thing to do is to connect all of the ESC pins into the Flight Controller, and all of the Flight Controller pins into the Receiver. The exact location of these pins should be labeled on the datasheets. Once all of these pins have been connected, it is time to connect the battery to the power distribution board. Turn on the quadcopter, and turn on/arm the flight controller and push up on the throttle. At this point, you should see all four motors moving. If they are not, this means that somewhere in your path there is a loss of signal. It is very important to address these broken paths as soon as possible, as the quadcopter will be unable to fly with them. Assuming each motor is moving well, and each has been calibrated (to the specifications listed on their datasheets), your quadcopter should be almost ready to fly.
+
+###Step 7: Balancing
+
+This step will be one of the most difficult, as the quadcopter is naturally in an unbalanced position. In order to balance this system, follow the instructions for the specific motors and flight controller. General tips for this step include 1) Take it slow, as the quad copter can be easily damaged at this stage, 2) Fully understand your system, as even a slight turn in the wrong direction can break a propeller, and 3) 
