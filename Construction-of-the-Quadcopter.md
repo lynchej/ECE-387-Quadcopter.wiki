@@ -35,4 +35,4 @@ At this point, the quadcopter should be ready for some testing. The first thing 
 
 ###Step 7: Balancing
 
-This step will be one of the most difficult, as the quadcopter is naturally in an unbalanced position. In order to balance this system, follow the instructions for the specific motors and flight controller. General tips for this step include 1) Take it slow, as the quad copter can be easily damaged at this stage, 2) Fully understand your system, as even a slight turn in the wrong direction can break a propeller, and 3) 
+This step will be one of the most difficult, as the quadcopter is naturally in an unbalanced position. In order to balance this system, follow the instructions for the specific motors and flight controller. General tips for this step include 1) Take it slow, as the quad copter can be easily damaged at this stage, 2) Fully understand your system, as even a slight turn in the wrong direction can break a propeller, and 3) Make sure do fly in an isolated space, as damage to both the quadcopter and to other objects can occur during this phase.
